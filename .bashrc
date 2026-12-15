@@ -14,7 +14,8 @@ __prompt_color() {
 
 # Soft color palette
 _PROMPT_RESET=$'\001\e[0m\002'
-_PROMPT_DATE=$(__prompt_color 139 207 155)
+_PROMPT_USER=$(__prompt_color 225 168 130)
+_PROMPT_DATE=$(__prompt_color 150 145 138)
 _PROMPT_CYAN=$(__prompt_color 114 207 195)
 _PROMPT_GREEN=$(__prompt_color 139 207 155)
 _PROMPT_YELLOW=$(__prompt_color 214 189 121)
@@ -338,7 +339,7 @@ __venv_prompt() {
 __set_prompt() {
     local rc=$?
 
-    local user_color="$_PROMPT_CYAN"
+    local user_color="$_PROMPT_USER"
     local arrow_color="$_PROMPT_GRAY"
     local ssh_indicator=""
 
